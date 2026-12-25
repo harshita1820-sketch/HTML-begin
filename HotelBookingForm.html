@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Hotel Booking Form</title>
+</head>
+<body align="center">
+    <h1 align="center"> Hotel Room Booking Form</h1>
+    <form action="/action.php">
+        <label for="101"> FULL NAME:</label>
+        <input type="text" id="101" name="fullname" required>
+        <br><br>
+        <label for="102"> EMAIL:</label>
+        <input type="email" id="102" name="email">
+        <br><br>
+        <label for="103"> PHONE:</label> 
+        <input type="number" id="103" name="number">
+        <br><br>
+        <label for="104"> Check-In-Date:</label>
+        <input type="date" id="104" name="date" placeholder="dd-mm-yy">
+        <br><br>
+        <label for="105"> Check-Out-Date:</label>
+        <input type="date" id="105" name="date" placeholder="dd-mm-yy"> 
+        <br><br>
+        <label for="106"> Room Type:</label>
+        <select id="106" name="room">
+            <option value="single room"> Single Room</option>
+            <option value="Double room"> Double Room</option>
+            <option value="Deluxe room"> Deluxe Room</option>
+            <option value="Suite room"> Suite Room</option>
+        </select> <br><br>
+        <label for="107"> Number of Guests:</label>
+        <input type="number" id="107" name="guests"> <br><br>
+        <label for="108"> Special Request:</label><br>
+        <textarea rows=4 cols=30 id="108" name="special request"> </textarea>
+        <br><br>
+        <input type="submit" value="Book Now">
+        <input type="reset" value="Reset Form">
+    </form>
+</body>
+</html>
